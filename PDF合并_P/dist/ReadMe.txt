@@ -1,0 +1,1 @@
+把要合并的pdf放to_comb里，然后双击MergePDF就行
